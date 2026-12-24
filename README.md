@@ -1,5 +1,5 @@
 # Jihye Heo
 
-Data science research and selected projects.
+M.S. Student in Data Science · Pusan National University
 
 **[View Portfolio ↗](https://jyeheo.github.io/)**
